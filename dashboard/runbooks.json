@@ -1,0 +1,6 @@
+{"runbooks":[
+{"match":["refresh dashboard","agent status"],"cmd":"python3 scripts/chief.py"},
+{"match":["git status","uncommitted"],"cmd":"git status --short | head -40"},
+{"match":["disk","storage"],"cmd":"df -h / | tail -1"}
+],
+"budget":{"max_model_runs_per_day":6,"max_sonnet_per_day":2,"timeout_sec":300,"max_voice_turns_per_day":40}}

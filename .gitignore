@@ -1,0 +1,8 @@
+# runtime state written by the server and the dispatcher
+dashboard/tasks.json
+dashboard/voice_session.json
+dashboard/voice_log.json
+dashboard/logs/
+__pycache__/
+.DS_Store
+.env

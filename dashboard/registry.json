@@ -1,0 +1,10 @@
+{
+ "agents": [
+  {"id": "claude-desktop", "name": "Claude Code Desktop", "goal": "Project coding sessions. Long-running work, one session per task.", "link": "claude://", "kind": "auto", "app": "Claude", "mode": "reactive", "mode_note": "Acts only when you start or message it."},
+  {"id": "claude-cli", "name": "Claude Code CLI", "goal": "Terminal runs: scripts, quick edits, one-off questions.", "link": "", "kind": "auto", "app": "Terminal", "mode": "reactive", "mode_note": "Acts only when you start or message it."},
+  {"id": "claude-web", "name": "Claude on the web", "goal": "Cloud sessions and scheduled routines. Not visible from this machine.", "link": "https://claude.ai/code", "kind": "manual", "mode": "proactive", "mode_note": "Scheduled routines run on their own."},
+  {"id": "codex", "name": "Codex", "goal": "Research and review threads, resumed from handoff notes.", "link": "", "kind": "auto", "mode": "reactive", "mode_note": "Acts only when you start or message it."},
+  {"id": "copilot", "name": "GitHub Copilot", "goal": "Inline suggestions and chat inside the editor.", "link": "", "kind": "auto", "app": "Visual Studio Code", "mode": "reactive", "mode_note": "Acts only when you type."},
+  {"id": "chatgpt", "name": "ChatGPT", "goal": "Drafting and second opinions. Not visible from this machine.", "link": "https://chatgpt.com", "kind": "manual", "app": "ChatGPT", "mode": "reactive", "mode_note": "Acts only when you message it."}
+ ]
+}
